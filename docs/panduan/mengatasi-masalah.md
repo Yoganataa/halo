@@ -9,6 +9,7 @@ Gunakan tabel ini untuk mencari tindakan dari pesan yang muncul di Halo atau And
 | **Izin overlay dicabut** | Aktifkan lagi izin overlay untuk Halo, lalu aktifkan ulang Halo. |
 | **Sistem menolak menjalankan layanan Halo** | Buka aplikasi Halo terlebih dahulu, lalu ketuk **Aktifkan Halo** dari layar aplikasi. |
 | **Halo dihentikan oleh sistem** | Buka Halo lalu ketuk **Aktifkan Halo** untuk menyalakan bubble lagi. |
+| **Halo hilang setelah menekan tombol X di daftar aplikasi terbaru (MIUI/HyperOS)** | Buka Halo lalu ketuk **Aktifkan Halo**. Agar tidak terulang, kunci kartu Halo: buka daftar aplikasi terbaru, tekan lama kartu Halo, lalu pilih ikon kunci. Jika ikon kunci tidak muncul, buka **Keamanan > Pengaturan > Boost speed > Kunci aplikasi**. Aktifkan juga **Autostart** untuk Halo di pengaturan aplikasi. Tombol X menghentikan paksa aplikasi; Halo tidak bisa menolak tindakan sistem ini. Di Android standar, menggeser kartu Halo saja tidak menghentikan Halo. |
 | Pengaturan overlay atau notifikasi tidak bisa dibuka | Buka **Pengaturan > Aplikasi > Halo**, lalu pilih **Tampil di atas aplikasi lain** atau **Notifikasi** secara manual. |
 | **Volume tidak dapat diubah** atau **Sistem memblokir perubahan volume di latar belakang** | Buka aplikasi Halo, lalu aktifkan ulang Halo. Di Android 17, perubahan volume dari latar belakang dibatasi sistem. |
 | **Slider volume tidak dapat ditampilkan** | Coba lagi; jika tetap gagal, buka Halo lalu aktifkan ulang. |

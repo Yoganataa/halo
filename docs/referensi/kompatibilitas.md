@@ -6,7 +6,7 @@ Halo 1.0.0 mendukung Android 9 (API 28) sampai Android 17 (API 37). Aplikasi mem
 
 | Lingkungan | Android / API | Cakupan verifikasi |
 | --- | --- | --- |
-| Perangkat fisik (MIUI) | Android 11 / API 30 | Aktivasi, bubble, bloom 1–5 aksi, dismiss di luar/bubble/Back, tahan volume, geser dan snap, redup dan garis tepi, rekaman layar dan suara dengan garis merah, Volume sistem, pintasan aplikasi, mulai saat boot setelah reboot nyata, notifikasi dimatikan lewat kanal. |
+| Perangkat fisik (LineageOS) | Android 11 / API 30 | Aktivasi, bubble, bloom 1–5 aksi, dismiss di luar/bubble/Back, tahan volume, geser dan snap, redup dan garis tepi, rekaman layar dan suara dengan garis merah, Volume sistem, pintasan aplikasi, mulai saat boot setelah reboot nyata, notifikasi dimatikan lewat kanal. |
 | BrowserStack Google Pixel 7 | Android 13 / API 33 | Instalasi baru, onboarding satu langkah tanpa prompt notifikasi, izin overlay, aktivasi, layanan foreground `specialUse`, notifikasi layanan tersembunyi secara default, pemilih aplikasi, peluncuran pintasan, geser matikan notifikasi. |
 | BrowserStack Google Pixel 8 | Android 14 / API 34 | Instalasi baru, aktivasi, notifikasi default mati, pemilih aplikasi dengan ikon, pemilihan pintasan Settings. |
 | BrowserStack Google Pixel 9 | Android 15 / API 35 | Aktivasi dengan layanan foreground `specialUse`, notifikasi default mati, pemilih aplikasi, peluncuran pintasan Calculator. |
@@ -17,6 +17,7 @@ Unit test JVM mencakup kebijakan domain: gesture, geometri bubble dan bloom, keb
 
 ## Batasan yang diketahui
 
+- **Daftar aplikasi terbaru:** di Android standar (diuji di LineageOS), menggeser kartu Halo saja tidak menghentikan Halo. Di MIUI/HyperOS, tombol **X** atau **Bersihkan semua** menghentikan paksa aplikasi, termasuk layanan foreground; menggeser kartu juga bisa menghentikannya tergantung versi. Kunci kartu Halo di daftar aplikasi terbaru dan aktifkan **Autostart** agar Halo tidak ikut dibersihkan. Perilaku ini berasal dari sistem, bukan dari Halo.
 - **Mulai saat boot:** sudah diuji dengan reboot nyata di Android 11 (API 30). Di Android 13–17 perilaku boot belum diuji dengan reboot nyata karena BrowserStack tidak menyediakan reboot atau shell; jalur ini hanya diverifikasi lewat dokumentasi Android dan pengujian manual layanan.
 - **Kunci layar dan Notifikasi:** sudah diimplementasikan dan bisa dipilih, tetapi belum diuji di perangkat fisik.
 - **TalkBack:** label aksesibilitas sudah tersedia, tetapi navigasi TalkBack fisik belum diuji.

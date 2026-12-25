@@ -79,4 +79,6 @@ Notifikasi sistem **Halo is displaying over other apps** tetap muncul saat izin 
 
 Buka aplikasi Halo lalu ketuk **Matikan Halo**. Bubble, layanan, dan notifikasi layanan akan berhenti. Rekaman yang sedang berjalan bisa dihentikan dari tombol **Hentikan rekaman** di layar utama.
 
+Di Android standar, menggeser kartu Halo dari daftar aplikasi terbaru tidak menghentikan Halo. Di MIUI/HyperOS, tombol **X** atau **Bersihkan semua** di daftar aplikasi terbaru menghentikan paksa aplikasi, dan menggeser kartu juga bisa menghentikannya tergantung versi. Agar Halo tetap berjalan, kunci kartu Halo di daftar aplikasi terbaru (tekan lama kartu, lalu pilih ikon kunci) dan aktifkan **Autostart** di pengaturan aplikasi. Jika Halo sudah hilang, buka Halo lalu ketuk **Aktifkan Halo** lagi.
+
 Jika ada kendala, lihat [mengatasi masalah](mengatasi-masalah.md).

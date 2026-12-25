@@ -1,0 +1,46 @@
+# Gradle and build output
+.gradle/
+.kotlin/
+build/
+**/build/
+!**/src/**/build/
+.gradletasknamecache
+
+# Local SDK and signing configuration
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# APK, bundle, and other generated artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+*.idsig
+output-metadata.json
+mapping.txt
+dist/
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Android capture and native build folders
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# Local agent notes with internal device/verification details
+AGENTS.md

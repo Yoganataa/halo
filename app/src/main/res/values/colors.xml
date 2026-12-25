@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="halo_background">#0B0B0D</color>
+    <color name="halo_accent">#2B2E33</color>
+    <color name="halo_recording">#E53935</color>
+    <color name="halo_launcher_background">#2B2E33</color>
+</resources>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Halo</string>
+
+    <!-- Header -->
+    <string name="header_title">Halo</string>
+
+    <!-- Status -->
+    <string name="status_active">Aktif</string>
+    <string name="status_inactive">Belum aktif</string>
+    <string name="status_starting">Menyalakan…</string>
+
+    <!-- Onboarding steps -->
+    <string name="step_label">Langkah %1$d dari %2$d</string>
+    <string name="step_overlay_title">Izinkan tampil di atas aplikasi lain</string>
+    <string name="step_overlay_reason">Hanya untuk menggambar bubble di atas aplikasi lain. Halo tidak membaca isi layar.</string>
+    <string name="action_open_overlay_settings">Buka pengaturan izin</string>
+    <string name="action_check_again">Sudah mengizinkan? Periksa lagi</string>
+    <string name="overlay_denied_hint">Jika belum diizinkan, aktifkan “Tampil di atas aplikasi lain” untuk Halo.</string>
+    <string name="step_ready_title">Siap diaktifkan</string>
+    <string name="step_ready_reason">Izin overlay sudah ada. Ketuk tombol untuk menampilkan bubble.</string>
+
+    <!-- Activate / active -->
+    <string name="action_activate">Aktifkan Halo</string>
+    <string name="action_deactivate">Matikan Halo</string>
+    <string name="action_activating">Menyalakan Halo…</string>
+    <string name="active_title">Bubble aktif</string>
+    <string name="active_body">Ketuk bubble untuk aksi, tahan 400 ms untuk volume, geser untuk pindah tepi.</string>
+    <string name="action_stop_recording">Hentikan rekaman</string>
+    <string name="action_stop_recording_short">Hentikan</string>
+    <string name="active_volume">Volume media saat ini: %1$d%%</string>
+    <string name="volume_badge_percent">%1$d%%</string>
+
+    <!-- Root mode -->
+    <string name="root_card_title">Mode root</string>
+    <string name="root_card_body_off">Screenshot, Kunci layar, Notifikasi tanpa aksesibilitas.</string>
+    <string name="root_card_body_on">Screenshot, Kunci layar, Notifikasi lewat root.</string>
+    <string name="root_card_requesting">Meminta izin root…</string>
+    <string name="root_card_unavailable">Root tidak tersedia atau ditolak.</string>
+    <string name="root_switch_a11y">Mode root</string>
+    <string name="error_root_unavailable">Root tidak tersedia atau izin root ditolak. Mode root tetap mati.</string>
+
+    <!-- Start after boot and notification card -->
+    <string name="boot_card_title">Mulai saat boot</string>
+    <string name="boot_card_body">Aktifkan Halo otomatis setelah perangkat menyala.</string>
+    <string name="boot_switch_a11y">Mulai saat boot</string>
+    <string name="notification_card_title">Notifikasi layanan</string>
+    <string name="notification_card_hidden">Mati. Halo tetap berjalan tanpa notifikasi layanan.</string>
+    <string name="notification_card_visible">Tampil. Bisa dimatikan lewat pengaturan; Halo tetap berjalan.</string>
+    <string name="notification_card_action">Atur</string>
+
+    <!-- Errors -->
+    <string name="error_dismiss">Tutup pesan</string>
+    <string name="error_overlay_missing">Izin tampil di atas aplikasi lain belum diberikan.</string>
+    <string name="error_overlay_settings_unavailable">Pengaturan izin overlay tidak dapat dibuka di perangkat ini. Buka Pengaturan > Aplikasi > Halo > Tampil di atas aplikasi lain.</string>
+    <string name="error_overlay_attach_failed">Bubble gagal ditampilkan. Coba aktifkan ulang.</string>
+    <string name="error_notification_settings_unavailable">Pengaturan notifikasi tidak dapat dibuka di perangkat ini. Buka Pengaturan > Aplikasi > Halo > Notifikasi.</string>
+    <string name="error_overlay_revoked">Izin overlay dicabut. Halo dihentikan; izinkan lagi lalu aktifkan ulang.</string>
+    <string name="error_foreground_denied">Sistem menolak menjalankan layanan Halo. Pastikan Halo sedang terbuka saat mengetuk Aktifkan Halo.</string>
+    <string name="error_system_stopped">Halo dihentikan oleh sistem. Ketuk Aktifkan Halo untuk menyalakan lagi.</string>
+    <string name="error_volume_panel_failed">Slider volume sistem tidak dapat ditampilkan. Coba lagi.</string>
+    <string name="error_volume_change_failed">Volume tidak dapat diubah. Coba lagi.</string>
+    <string name="error_volume_blocked">Sistem memblokir perubahan volume di latar belakang. Buka Halo lalu aktifkan ulang.</string>
+    <string name="error_recording_failed">Rekaman dihentikan karena terjadi kesalahan. Coba lagi.</string>
+    <string name="error_unknown">Terjadi kesalahan saat menjalankan Halo. Coba lagi.</string>
+
+    <!-- How to -->
+    <string name="howto_title">Cara pakai</string>
+    <string name="howto_tap_title">Ketuk bubble</string>
+    <string name="howto_tap_body">Membuka ikon aksi di sekitar bubble. Saat merekam, ketuk garis merah di tepi layar untuk berhenti dan menyimpan.</string>
+    <string name="howto_bloom_title">Ketuk ikon aksi</string>
+    <string name="howto_bloom_body">Aksi langsung berjalan. Ketuk di luar, bubble lagi, atau Kembali untuk menutup. Saat merekam, panel dikunci.</string>
+    <string name="howto_volume_title">Tahan 400 ms</string>
+    <string name="howto_volume_body">Slider volume cepat langsung terbuka. Geser atas atau bawah (16 dp per langkah), lalu lepas untuk menutup. Tetap bisa saat merekam.</string>
+    <string name="howto_drag_title">Geser bubble</string>
+    <string name="howto_drag_body">Pindahkan posisi; bubble menempel ke tepi kiri atau kanan.</string>
+    <string name="howto_fade_title">Redup lalu menyingkir</string>
+    <string name="howto_fade_body">Setelah 1,5 detik bubble meredup sesuai pengaturan. Setelah 3 detik menyingkir ke garis di tepi layar; ketuk garisnya untuk memunculkan lagi.</string>
+    <string name="howto_show">Tampilkan cara pakai</string>
+    <string name="howto_hide">Sembunyikan cara pakai</string>
+    <string name="privacy_note">Tanpa internet. Tanpa pelacakan. Pengaturan hanya tersimpan di perangkat ini.</string>
+
+    <!-- Customization -->
+    <string name="customize_title">Kustomisasi</string>
+    <string name="customize_opacity_title">Redup saat diam</string>
+    <string name="customize_opacity_value">%1$d%%</string>
+    <string name="customize_opacity_a11y">Redup saat diam %1$d%%</string>
+    <string name="customize_actions_title">Aksi bubble</string>
+    <string name="customize_actions_count">Terpasang %1$d/%2$d</string>
+    <string name="customize_actions_body">Urutan menentukan posisi ikon.</string>
+    <string name="customize_actions_full_hint">5 slot penuh. Lepas satu untuk mengganti.</string>
+    <string name="customize_actions_add_more">Tambah aksi</string>
+    <string name="customize_actions_slot">Slot %1$d</string>
+    <string name="customize_actions_slot_change">Slot %1$d · Ketuk untuk ganti</string>
+    <string name="customize_actions_move_up">Naikkan %1$s</string>
+    <string name="customize_actions_move_down">Turunkan %1$s</string>
+    <string name="customize_actions_remove">Lepas %1$s</string>
+    <string name="customize_actions_add">Tambah %1$s</string>
+    <string name="customize_actions_reset">Kembalikan default</string>
+    <string name="error_settings_save">Pengaturan tidak dapat disimpan. Coba lagi.</string>
+
+    <!-- Bubble accessibility -->
+    <string name="bubble_a11y">Bubble Halo. Volume media %1$d persen.</string>
+    <string name="bubble_a11y_recording_screen">Halo sedang merekam layar. Ketuk untuk berhenti. Tahan untuk volume.</string>
+    <string name="bubble_a11y_recording_voice">Halo sedang merekam suara. Ketuk untuk berhenti. Tahan untuk volume.</string>
+    <string name="bubble_a11y_retracted">Garis bubble Halo di tepi layar. Ketuk untuk menampilkan bubble.</string>
+    <string name="bubble_action_open_bloom">Buka aksi cepat</string>
+    <string name="bubble_action_close_bloom">Tutup aksi cepat</string>
+    <string name="bubble_action_stop_recording">Hentikan rekaman</string>
+    <string name="bubble_action_restore">Tampilkan bubble</string>
+    <string name="bubble_action_move_to_left">Pindah ke kiri</string>
+    <string name="bubble_action_move_to_right">Pindah ke kanan</string>
+    <string name="bubble_action_volume_up">Naikkan volume</string>
+    <string name="bubble_action_volume_down">Turunkan volume</string>
+
+    <!-- Bloom actions -->
+    <string name="bloom_action_screenshot">Screenshot</string>
+    <string name="bloom_action_screen_record">Rekam layar</string>
+    <string name="bloom_action_voice_record">Rekam suara</string>
+    <string name="bloom_action_assistant">Asisten</string>
+    <string name="bloom_action_volume_panel">Volume sistem</string>
+    <string name="bloom_action_lock_screen">Kunci layar</string>
+    <string name="bloom_action_flashlight">Senter</string>
+    <string name="bloom_action_notification_panel">Notifikasi</string>
+    <string name="bloom_action_open_app">Buka aplikasi</string>
+    <string name="bloom_action_open_format">Buka %1$s</string>
+
+    <!-- App shortcut picker -->
+    <string name="open_app_pick_title">Pilih aplikasi</string>
+    <string name="open_app_search_hint">Cari aplikasi</string>
+    <string name="open_app_search_clear">Hapus pencarian</string>
+    <string name="open_app_empty">Tidak ada aplikasi yang cocok.</string>
+    <string name="open_app_loading">Memuat aplikasi…</string>
+    <string name="open_app_close">Tutup</string>
+    <string name="open_app_change">Ganti aplikasi</string>
+    <string name="open_app_unavailable">Aplikasi tidak ditemukan. Pilih aplikasi lain di Halo.</string>
+
+    <!-- Action feedback -->
+    <string name="action_failed">%1$s gagal. Coba lagi.</string>
+    <string name="action_accessibility_not_ready">Layanan aksesibilitas belum siap. Coba lagi sebentar.</string>
+    <string name="screenshot_taken">Screenshot diambil</string>
+    <string name="screenshot_saved">Screenshot disimpan di Pictures/Halo</string>
+    <string name="flashlight_on">Senter menyala</string>
+    <string name="flashlight_off">Senter mati</string>
+    <string name="flashlight_unavailable">Senter tidak tersedia di perangkat ini</string>
+    <string name="flashlight_busy">Senter tidak bisa dipakai karena kamera sedang digunakan</string>
+    <string name="assistant_unavailable">Asisten tidak ditemukan di perangkat ini</string>
+    <string name="assistant_failed">Asisten tidak dapat dibuka</string>
+    <string name="recording_busy_screen">Sedang merekam layar. Hentikan dulu sebelum memulai rekaman lain.</string>
+    <string name="recording_busy_voice">Sedang merekam suara. Hentikan dulu sebelum memulai rekaman lain.</string>
+    <string name="screen_record_permission_cancelled">Izin rekam layar dibatalkan</string>
+    <string name="recording_saved_screen">Rekaman layar disimpan di Movies/Halo</string>
+    <string name="recording_saved_voice">Rekaman suara disimpan di Music/Halo</string>
+    <string name="recording_saved_screen_system">Rekaman layar dihentikan sistem dan disimpan di Movies/Halo</string>
+    <string name="recording_failed_title">Rekaman gagal</string>
+    <string name="recording_failed_text">Rekaman dihentikan karena terjadi kesalahan. Coba lagi.</string>
+
+    <!-- Contextual permission disclosure -->
+    <string name="permission_cancel">Batal</string>
+    <string name="permission_retry">Coba lagi</string>
+    <string name="permission_open_settings">Buka pengaturan aplikasi</string>
+    <string name="permission_flow_in_progress">Selesaikan izin yang sedang terbuka dulu.</string>
+    <string name="permission_flow_failed">Tidak dapat membuka alur izin. Coba lagi.</string>
+    <string name="permission_settings_unavailable">Pengaturan aplikasi tidak dapat dibuka di perangkat ini.</string>
+    <string name="permission_accessibility_title">Aktifkan aksesibilitas untuk aksi ini</string>
+    <string name="permission_accessibility_body">Halo memakai layanan aksesibilitas hanya untuk menjalankan Screenshot, Kunci layar, dan Panel notifikasi dari bubble. Halo tidak membaca isi layar, teks, atau input, dan tidak menyimpan data.</string>
+    <string name="permission_accessibility_allow">Buka pengaturan aksesibilitas</string>
+    <string name="permission_accessibility_still_off">Aksesibilitas Halo belum aktif. Aktifkan di Pengaturan Aksesibilitas lalu kembali ke sini.</string>
+    <string name="permission_accessibility_not_ready">Layanan aksesibilitas belum siap. Coba lagi sebentar.</string>
+    <string name="permission_microphone_title">Izinkan mikrofon</string>
+    <string name="permission_microphone_body">Halo memakai mikrofon hanya saat kamu merekam suara. Selama merekam, bubble menjadi garis merah di tepi layar dan bisa diketuk untuk berhenti. Rekaman disimpan di Music/Halo.</string>
+    <string name="permission_microphone_allow">Izinkan mikrofon</string>
+    <string name="permission_microphone_denied">Izin mikrofon ditolak. Rekaman suara tidak bisa dimulai.</string>
+    <string name="permission_microphone_blocked">Izin mikrofon diblokir. Buka pengaturan aplikasi untuk mengizinkannya.</string>
+    <string name="permission_storage_title">Izinkan penyimpanan</string>
+    <string name="permission_storage_body">Halo perlu menyimpan rekaman atau screenshot di perangkat ini.</string>
+    <string name="permission_storage_allow">Izinkan penyimpanan</string>
+    <string name="permission_storage_denied">Izin penyimpanan ditolak, jadi rekaman atau screenshot tidak bisa disimpan.</string>
+    <string name="permission_storage_blocked">Izin penyimpanan diblokir. Buka pengaturan aplikasi untuk mengizinkannya.</string>
+
+    <!-- Accessibility service (shown in system settings and Play disclosure) -->
+    <string name="accessibility_service_label">Halo</string>
+    <string name="accessibility_service_summary">Menjalankan Screenshot, Kunci layar, dan Panel notifikasi dari bubble Halo.</string>
+    <string name="accessibility_service_description">Halo memakai layanan aksesibilitas hanya untuk menjalankan aksi Screenshot, Kunci layar, dan Panel notifikasi saat kamu memilihnya di bubble. Halo tidak membaca isi layar, teks, atau input, dan tidak mengirim data ke mana pun.</string>
+
+    <!-- Unsupported device -->
+    <string name="unsupported_title">Perangkat belum didukung</string>
+    <string name="unsupported_body">Halo tidak mendukung HarmonyOS 5 atau versi yang lebih baru.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_service_name">Bubble aktif</string>
+    <string name="notification_channel_service_description">Notifikasi layanan saat bubble Halo sedang berjalan.</string>
+    <string name="notification_channel_alert_name">Peringatan Halo</string>
+    <string name="notification_channel_alert_description">Pemberitahuan saat sistem memblokir slider atau perubahan volume, atau saat rekaman gagal.</string>
+    <string name="notification_channel_recording_name">Rekaman</string>
+    <string name="notification_channel_recording_description">Notifikasi saat Halo merekam layar atau suara.</string>
+    <string name="notification_title">Halo aktif</string>
+    <string name="notification_text">Bubble siap dipakai. Ketuk untuk membuka Halo.</string>
+    <string name="notification_stop">Hentikan</string>
+    <string name="recording_notification_screen_title">Merekam layar</string>
+    <string name="recording_notification_voice_title">Merekam suara</string>
+    <string name="recording_notification_text">Ketuk Hentikan atau ketuk bubble Halo untuk berhenti dan menyimpan.</string>
+    <string name="alert_volume_panel_title">Slider volume tidak tampil</string>
+    <string name="alert_volume_panel_text">Sistem menolak menampilkan slider volume. Buka Halo lalu coba lagi.</string>
+    <string name="alert_volume_change_failed_title">Volume tidak berubah</string>
+    <string name="alert_volume_change_failed_text">Sistem menolak perubahan volume. Coba lagi atau buka Halo.</string>
+    <string name="alert_volume_blocked_title">Volume diblokir sistem</string>
+    <string name="alert_volume_blocked_text">Sistem mengabaikan perubahan volume di latar belakang. Buka Halo untuk mengaktifkan ulang.</string>
+</resources>

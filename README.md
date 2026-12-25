@@ -20,7 +20,7 @@ Bubble mengambang untuk aksi cepat di Android. Ketuk bubble untuk membuka hingga
 
 ## Unduh
 
-[Unduh APK Halo 1.0.0](https://github.com/Yoganataa/labs-releases/releases/download/halo-latest/halo.apk)
+[Unduh APK Halo 1.0.0](https://github.com/Yoganataa/halo/releases/latest/download/halo.apk)
 
 - Minimal Android 9 (API 28), target Android 17 (API 37).
 - Tidak membutuhkan root atau aksesibilitas untuk fitur dasar; keduanya opsional.

@@ -70,7 +70,7 @@ Jangan pernah commit keystore, `keystore.properties`, atau kata sandinya. Simpan
 - Naikkan `versionCode` (dan `versionName` sesuai Semantic Versioning) sebelum merilis build baru. `versionCode` harus selalu naik agar pembaruan bisa dipasang.
 - Perbarui [CHANGELOG](../../CHANGELOG.md) untuk perubahan yang terlihat pengguna.
 - Build rilis harus memakai keystore produksi, bukan debug keystore. APK debug-signed hanya untuk pengujian dan tidak boleh dipublikasikan.
-- Rilis APK dipublikasikan manual oleh pengelola ke [labs-releases](https://github.com/Yoganataa/labs-releases) pada URL tetap `https://github.com/Yoganataa/labs-releases/releases/download/halo-latest/halo.apk`.
+- Rilis APK dipublikasikan lewat GitHub Releases repo ini dengan tag SemVer (misalnya `v1.0.0`) dan aset bernama `halo.apk`. URL unduhan di [README](../../README.md) memakai `https://github.com/Yoganataa/halo/releases/latest/download/halo.apk`; `versionCode` tetap harus naik di setiap rilis meskipun nama asetnya sama.
 
 ## Kebersihan repo Git
 

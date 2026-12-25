@@ -65,3 +65,7 @@ Detail ada di [build dan rilis](docs/pengembangan/build-dan-rilis.md) serta [ver
 ## Privasi
 
 Halo tidak meminta izin `INTERNET`. Pengaturan disimpan lokal dengan DataStore, dan file hasil aksi disimpan ke MediaStore di perangkat. Detailnya ada di [izin dan data](docs/referensi/izin-dan-data.md).
+
+## Lisensi
+
+Halo tersedia di bawah [MIT License](LICENSE).
